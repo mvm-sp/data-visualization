@@ -335,16 +335,6 @@ Utilize uma cor neutra para o contexto e uma cor de destaque para a informação
 
 *Direcionamento da atenção: Sé.*
 
-
-![Direcionamento da atenção: Tatuapé](images/07-01-17.png)
-
-*Direcionamento da atenção: Tatuapé.*
-
-
-![Direcionamento da atenção: Brás](images/07-01-18.png)
-
-*Direcionamento da atenção: Brás.*
-
 Dados simulados. O destaque muda o foco narrativo sem alterar os dados. A cor não deve ser o único mecanismo de distinção: utilize também rótulos, formas, contraste e posicionamento, garantindo acessibilidade.
 
 ## Títulos descritivos versus títulos explicativos
@@ -445,10 +435,6 @@ Storyboard é uma representação estruturada da sequência de uma história ant
 
 ![Narrativa linear: sequência controlada pelo autor](images/07-01-24.png)
 
-*Narrativa linear: sequência controlada pelo autor.*
-
-
-![Narrativa interativa: usuário no centro](images/07-01-25.png)
 
 *Narrativa interativa: usuário no centro.*
 
