@@ -55,9 +55,11 @@ A estação **Sé**, compartilhada pelas duas linhas, aparece em ambas as visual
 ### **Metodologia**
 
 A medida utilizada é a **quantidade de passageiros por funcionário**:
+
 $$
 [I_i=\frac{P_i}{L_i+S_i}]
 $$
+
 Onde:
 
 $$(P_i): passageiros por dia na estação.$$
@@ -75,7 +77,7 @@ Um indicador acima de 926 representa maior carga relativa por funcionário em co
 
 Gráfico comparativo de passageiros por funcionário nas linhas Azul e Vermelha
 
-![alt text](images/02-01-01.png)
+![alt text](images/08-02-01.png)
 
 
 
@@ -135,12 +137,11 @@ O cálculo é aplicado às 38 estações. As vagas são arredondadas pelo métod
 
 Gráfico de redistribuição dos funcionários nas linhas Azul e Vermelha
 
-![alt text](images/02-01-02.png)
+![alt text](images/08-02-02.png)
 
 Existem outras formas de visualização do mesmo cenário que podem ser consultadas em:
 
 [Gráfico de barras limpeza e seguranca](images/08-02-03.png)
-
 
 [Small multiples linha azul limpeza e seguranca](images/08-02-04.png)
 
