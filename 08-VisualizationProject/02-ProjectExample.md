@@ -60,6 +60,11 @@ $$
 [I_i=\frac{P_i}{L_i+S_i}]
 $$
 
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
 Onde:
 
 $$(P_i): passageiros por dia na estação.$$
