@@ -126,7 +126,7 @@ $$
 Para Segurança:
 
 $$
-[ S_i^{*}=\frac{P_i}{P\_{\text{total}}}\times 1.184 ]
+[ S_i^{*}=\frac{P_i}{P_{\text{total}}}\times 1.184 ]
 $$
 
 O efetivo proposto é:
