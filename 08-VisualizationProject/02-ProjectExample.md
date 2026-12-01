@@ -129,7 +129,7 @@ $$
 [ S_i^{*}=\frac{P_i}{P_{\text{total}}}\times 1.184 ]
 $$
 
-O efetivo proposto é:
+O efetivo proposto:
 
 $$
 [ F_i^{*}=L_i^{*}+S_i^{*} ]
