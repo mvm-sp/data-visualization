@@ -129,10 +129,10 @@ $$
 [ S_i^{*}=\frac{P_i}{P_{\text{total}}}\times 1.184 ]
 $$
 
-O efetivo proposto:
+O efetivo proposto é:
 
 $$
-[ F_i^{*}=L_i^{*}+S_i^{*} ]
+F_i^{*}=L_i^{*}+S_i^{*}
 $$
 
 E a variação de funcionários é:
