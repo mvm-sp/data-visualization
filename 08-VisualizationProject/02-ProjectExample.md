@@ -132,7 +132,7 @@ $$
 O efetivo proposto é:
 
 $$
-F_i^{*}=L_i^{*}+S_i^{*}
+F_i^{\ast}=L_i^{\ast}+S_i^{\ast}
 $$
 
 E a variação de funcionários é:
