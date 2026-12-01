@@ -61,10 +61,6 @@ $$
 $$
 
 
-$$
-x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
-$$
-
 Onde:
 
 $$(P_i): passageiros por dia na estação.$$
@@ -73,9 +69,11 @@ $$(S_i): funcionários de Segurança.$$
 $$(I_i): carga diária de passageiros por funcionário.$$
 
 A média global é:
+
 $$
 [ I\_{\text{médio}}=\frac{2.328.000}{2.514}\approx 926 ]
 $$
+
 Um indicador acima de 926 representa maior carga relativa por funcionário em comparação com a média da rede simulada.
 
 ### **Visualização 1 — Passageiros por funcionário**
@@ -120,6 +118,7 @@ Santa Cruz e Santana ficam abaixo da referência global, indicando menor carga p
 A proposta utiliza a participação percentual de cada estação na demanda global para calcular o efetivo teórico de cada atividade.
 
 Para Limpeza:
+
 $$
 [ L_i^{*}=\frac{P_i}{P\_{\text{total}}}\times 1.330 ]
 $$
@@ -128,14 +127,19 @@ Para Segurança:
 
 $$[ S_i^{*}=\frac{P_i}{P\_{\text{total}}}\times 1.184 ]
 $$
+
 O efetivo proposto é:
+
 $$
 [ F_i^{*}=L_i^{*}+S_i^{*} ]
 $$
+
 E a variação de funcionários é:
+
 $$
 [ \Delta F_i=F_i^{*}-(L_i+S_i) ]
 $$
+
 O cálculo é aplicado às 38 estações. As vagas são arredondadas pelo método dos maiores restos, conservando exatamente os totais de 1.330 funcionários de Limpeza e 1.184 de Segurança.
 
 ### **Visualização 2 — Efetivo atual versus proposto**
