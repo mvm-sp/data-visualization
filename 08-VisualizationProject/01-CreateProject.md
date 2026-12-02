@@ -251,34 +251,44 @@ Nesta etapa, os dados deixam de ser apenas registros e passam a constituir evid�
 
 Inicialmente, deve-se calcular um indicador de carga operacional:
 
-\\[ C_i=\frac{P_i}{F_i} \\]
+$$
+[ C_i=\frac{P_i}{F_i} ]
+$$
 
 Onde:
 
 | Símbolo   | Significado                  |
 | --------- | ---------------------------- |
-| \\(C_i\\) | Carga operacional da estação |
-| \\(P_i\\) | Volume diário de passageiros |
-| \\(F_i\\) | Quantidade de funcionários   |
+| (C_i) | Carga operacional da estação |
+| (P_i) | Volume diário de passageiros |
+| (F_i) | Quantidade de funcionários   |
 
 Em seguida, pode-se construir um cenário de distribuição proporcional dos recursos disponíveis.
 
 **Efetivo de limpeza proposto:**
 
-\\[ L_i^{\ast}=\frac{P_i}{P\_{\text{total}}}\times 1330 \\]
+$$
+[ L_i^{\ast}=\frac{P_i}{P\_{\text{total}}}\times 1330]
+$$
 
 **Efetivo de segurança proposto:**
 
-\\[ S_i^{\ast}=\frac{P_i}{P\_{\text{total}}}\times 1184 \\]
+$$
+[ S_i^{\ast}=\frac{P_i}{P\_{\text{total}}}\times 1184]
+$$
 
 **Efetivo total proposto:**
 
-\\[ F_i^{\ast}=L_i^{\ast}+S_i^{\ast} \\]
+$$
+[ F_i^{\ast}=L_i^{\ast}+S_i^{\ast}]
+$$
 
 **Variação do efetivo:**
 
-\\[ \Delta F_i=F_i^{\ast}-(L_i+S_i) \\]
+$$
+[ \Delta F_i=F_i^{\ast}-(L_i+S_i) ]
 
+$$
 O resultado permite identificar estações que receberiam ou cederiam funcionários segundo o critério de proporcionalidade adotado.
 
 ### **Comparação entre cenário atual e proposto**
@@ -506,7 +516,7 @@ Apresentação formal, roteiro de comunicação, recomendações e proposta de e
 
 **Critério de conclusão:** o público deve compreender o problema, reconhecer as evidências, interpretar os resultados e identificar as próximas ações.
 
-## **10. Matriz de rastreabilidade do projeto**
+## **Matriz de rastreabilidade do projeto**
 
 Um dos instrumentos mais importantes que Propomos para esta metodologia é a **matriz de rastreabilidade analítica**.
 
@@ -525,7 +535,7 @@ Essa matriz evita que sejam produzidos gráficos sem propósito analítico, perg
 
 Ela também funciona como um instrumento de documentação e avaliação acadêmica.
 
-## **11. Framework de execução e acompanhamento**
+## **Framework de execução e acompanhamento**
 
 A tabela abaixo consolida as etapas, atividades e entregáveis da metodologia.
 
@@ -582,7 +592,7 @@ A tabela abaixo consolida as etapas, atividades e entregáveis da metodologia.
 - [ ] Preparar a apresentação
 - [ ] Validar recomendações e próximas ações
 
-## **14. Síntese conceitual**
+## **Resumo**
 
 A metodologia pode ser sintetizada em uma cadeia de transformação progressiva:
 
