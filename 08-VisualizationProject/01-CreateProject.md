@@ -287,8 +287,8 @@ $$
 
 $$
 [ \Delta F_i=F_i^{\ast}-(L_i+S_i) ]
-
 $$
+
 O resultado permite identificar estações que receberiam ou cederiam funcionários segundo o critério de proporcionalidade adotado.
 
 ### **Comparação entre cenário atual e proposto**
